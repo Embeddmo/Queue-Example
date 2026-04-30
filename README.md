@@ -1,4 +1,4 @@
-# Embeddmo Queue library – Example application
+# Embeddmo Queue library – example application
 
 ## Overview
 
@@ -8,7 +8,7 @@ The goal of this project is to showcase how modules can communicate in a clean, 
 
 ---
 
-## Important Notice
+## Important notice
 
 The **Embeddmo Queue** library is **proprietary (private)** and is **NOT included** in this repository.
 
@@ -20,7 +20,7 @@ As a result:
 
 ---
 
-## Contribution Policy
+## Contribution policy
 
 This repository is provided as a read-only example project.
 
@@ -29,7 +29,7 @@ Issues and feedback are welcome, but contributions to the codebase are not part 
 
 ---
 
-## What This Example Demonstrates
+## What this example demonstrates
 
 * Basic queue initialization and configuration
 * Sending and receiving messages between modules
@@ -38,7 +38,7 @@ Issues and feedback are welcome, but contributions to the codebase are not part 
 
 ---
 
-## How to Use This Repository
+## How to use this repository
 
 Even though the project cannot be built directly, you can:
 
@@ -49,7 +49,7 @@ Even though the project cannot be built directly, you can:
 
 ---
 
-## Intended Audience
+## Intended audience
 
 This example is intended for:
 
